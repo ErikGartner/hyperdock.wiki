@@ -16,6 +16,10 @@ The file can contain multiple plots and each plot can contain multiple data seri
     "label": "the name of the data serie",
     "x": [1, 2, 3],
     "y": [1.0, 2.0, 3.0],
+  }, {
+    "label": "the second serie",
+    "x": [1, 2, 3],
+    "y": [2.0, 4.0, 9.0],
   }]
 }]
 ```
