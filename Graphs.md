@@ -14,8 +14,8 @@ The file can contain multiple plots and each plot can contain multiple data seri
   "y_axis": "the y-axis name",
   "series": [{
     "label": "the name of the data serie",
-    "x": [1, 2, 3, ...],
-    "y": [1.0, 2.0, 3.0, ...],
+    "x": [1, 2, 3],
+    "y": [1.0, 2.0, 3.0],
   }]
 }]
 ```
