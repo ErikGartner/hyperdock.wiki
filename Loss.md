@@ -6,9 +6,9 @@ The `loss.json` format for the loss file is:
 
 ```json
 {
-  "status": "OK",
+  "status": "ok",
   "loss": 0.0
 }
 ```
 
-Status can be either *FAIL* or *OK*. When status is *OK* Hyperdock expects the float *loss* to indicate how well the optmization went, where smaller is considered better. 
+Status can be either *fail* or *ok*. When status is *ok* Hyperdock expects the float *loss* to indicate how well the optmization went, where smaller is considered better. 
